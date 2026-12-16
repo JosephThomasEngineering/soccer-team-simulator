@@ -1,9 +1,30 @@
 # Soccer Manager & Match Simulator
 
-**Author:** Joseph Thomas
-**Course:** CS 1428 - Foundations of Computer Science I
-**University:** Texas State University
-**Semester:** Fall 2026
+![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
+![Standard](https://img.shields.io/badge/Standard-C%2B%2B20-blue)
+![Build](https://img.shields.io/badge/Build-CMake-green)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+A terminal-based soccer management and match simulation application developed as an Honors Computer Science semester project at Texas State University.
+
+## Project Highlights
+
+| Feature | Scale |
+|---|---:|
+| C++ source code | 1,387 lines |
+| Player database | 200 players |
+| Tactical formations | 4 |
+| Difficulty levels | 4 |
+| League teams | 5 |
+| Matches per team per season | 8 |
+
+**Developer:** Joseph Thomas  
+**University:** Texas State University  
+**Major:** Electrical Engineering  
+**Course:** Honors CS 1428  
+**Completed:** November 2026
+
+---
 
 ## Project Description
 
@@ -44,17 +65,17 @@ my interests with the programming concepts I learned in CS 1428.
 
 ## System Requirements
 
-- C++17 or later
-- CLion or another compatible C++ IDE
-- C++ compiler
-- Player database file
+- C++20-compatible compiler
+- CMake 4.3 or later
+- CLion or another compatible C++ development environment
+- players.txt included in the working directory
 
 ## Installation and Setup
 
 1. Download the project files.
 2. Open the project folder in CLion.
 3. Make sure `main.cpp` and `players.txt` are included.
-4. Make sure the project uses C++17 or later.
+4. Make sure the project uses C++20 or later.
 5. Set the working directory to the folder containing `players.txt`.
 6. Build and run the program.
 

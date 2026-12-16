@@ -36,6 +36,40 @@ their finances, simulate matches, and compete in multiple seasons.
 I chose this project because I enjoy soccer and wanted to combine
 my interests with the programming concepts I learned in CS 1428.
 
+## Gameplay Screenshots
+
+### Main Menu
+Central interface for squad management, transfers,
+match simulation, finances and season progression.
+
+![Main Menu](screenshots/main-menu.png)
+
+### Starting XI and Tactical Formation
+Customizable starting lineup with position-based
+player selection and tactical formations.
+
+![Starting XI](screenshots/starting-xi.png)
+
+### Transfer Market
+Player recruitment, selling, squad management
+and transfer budget controls.
+
+![Transfer Market](screenshots/transfer-market.png)
+
+### Match Simulation
+Simulated match results featuring possession,
+shots, disciplinary cards, goal scorers,
+player statistics and financial rewards.
+
+![Match Results](screenshots/match-results.png)
+
+### Season Mode and League Standings
+Multi-team league simulation featuring home and
+away fixtures, league standings, club finances,
+season persistence and career progression.
+
+![League Standings](screenshots/league-table.png)
+
 ## Project Features
 
 - Database of 200 soccer players
